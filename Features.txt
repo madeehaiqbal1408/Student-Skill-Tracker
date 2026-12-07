@@ -1,0 +1,52 @@
+========================================
+       STUDENT SKILL TRACKER
+          PROJECT FEATURES
+========================================
+
+1. STUDENT MANAGEMENT
+
+- Add new student information.
+- Store student name and student ID.
+- Maintain basic student details.
+- View student information.
+- Update student records when required.
+
+2. SKILL MANAGEMENT
+
+- Add new skills to a student profile.
+- Store technical and non-technical skills.
+- Update previously added skills.
+- Remove skills when they are no longer required.
+- View all recorded skills.
+
+3. SKILL CATEGORIZATION
+
+- Organize skills into different categories.
+- Maintain technical skill records.
+- Maintain non-technical skill records.
+- Make skill information easier to understand.
+
+4. SKILL PROGRESS TRACKING
+
+- Maintain the learning status of each skill.
+- Identify skills that are currently being learned.
+- Record completed learning activities.
+- Monitor basic skill development.
+
+5. RECORD VIEWING
+
+- Display student details.
+- Display individual skill records.
+- View categorized skill information.
+- Access stored information in an organized manner.
+
+6. DATA MANAGEMENT
+
+- Store student and skill information.
+- Update existing records.
+- Maintain organized information.
+- Retrieve stored records when required.
+
+========================================
+          END OF FEATURES
+========================================
